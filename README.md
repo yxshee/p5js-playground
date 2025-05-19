@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/processing/p5.js/main/logo.png" alt="p5.js logo" width="120"/>
+  <img src="assets/main.jpg" alt="p5.js logo" width="120"/>
 </p>
 
 <h1 align="center">
