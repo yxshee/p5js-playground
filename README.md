@@ -131,9 +131,6 @@ This project is licensed under [CC0 1.0 Universal](LICENSE) — free for any use
 
 <img src="assets/000001.jpg" width="19%" >
 
-<img src="assets/000002.jpg" width="19%" >
-
-<img src="assets/000003.jpg" width="19%" >
 
 <img src="assets/000004.jpg" width="19%" >
 
