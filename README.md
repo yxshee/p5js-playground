@@ -71,9 +71,6 @@ Visit [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## 🖥️ Demo
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/1910070/273420303-creative-demo.gif" alt="Demo" width="600"/>
-</p>
 
 <table align="center">
   <tr>
