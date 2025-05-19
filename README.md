@@ -69,6 +69,16 @@ Visit [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
+## 🖥️ Demo
+
+Check out a live demo of p5js Playground in action:
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/1910070/273420303-creative-demo.gif" alt="Demo" width="600"/>
+</p>
+
+---
+
 ## ✨ Usage
 
 1. **Chat with the AI**: Describe the art or game you want to create.
