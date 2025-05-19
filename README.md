@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-  🎨 p5js Playground
+  <img src="assets/p5js.gif" alt="p5.js logo" width="120"/> p5js Playground
 </h1>
 
 <p align="center">
