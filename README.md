@@ -83,8 +83,8 @@ Check out a live demo of p5js Playground in action:
     <th>Live Preview</th>
   </tr>
   <tr>
-    <td align="center"><img src="assets/prompt.png" alt="Prompt Example" width="300"/></td>
-    <td align="center"><img src="assets/preview.png" alt="Live Preview" width="300"/></td>
+    <td align="center"><img src="assets/prompt.png" alt="Prompt Example" width="300" height="300"/></td>
+    <td align="center"><img src="assets/preview.png" alt="Live Preview" width="300" height="300"/></td>
   </tr>
 </table>
 
