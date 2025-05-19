@@ -92,10 +92,6 @@ Visit [http://localhost:3000](http://localhost:3000) in your browser.
 3. **Preview live**: See your creation update instantly!
 4. **Save & Share**: Download or share your interactive sketch.
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/1910070/273420303-creative-demo.gif" alt="Demo" width="600"/>
-</p>
-
 ---
 
 ## 💡 Example Prompts
