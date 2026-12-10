@@ -9,9 +9,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@google/genai": "latest",
-    "lit": "latest",
-    "marked": "latest",
+    "@google/genai": "^3.9.0",
+    "lit": "^3.3.3",
+    "marked": "^18.4.1",
     "highlight.js": "^11.11.1",
     "marked-highlight": "^2.2.1"
   },
